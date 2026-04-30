@@ -1,100 +1,100 @@
 ---
 layout: default
-title: LuminaCut 隐私政策
+title: LuminaCut Privacy Policy
 ---
 
-# LuminaCut 隐私政策
+# LuminaCut Privacy Policy
 
-**最后更新日期：2026年4月28日**
-
----
-
-## 1. 引言
-
-欢迎使用 LuminaCut（以下简称"本应用"）。本隐私政策旨在向您说明我们如何收集、使用、存储和保护您的个人信息。使用本应用即表示您同意本隐私政策的条款。
+**Last Updated: April 28, 2026**
 
 ---
 
-## 2. 信息收集
+## 1. Introduction
 
-### 2.1 我们收集的信息
-
-本应用可能收集以下类型的信息：
-
-| 信息类型 | 用途 | 是否必需 |
-|---------|------|----------|
-| 相机权限 | 拍摄照片进行编辑 | 是（核心功能） |
-| 相册访问权限 | 选择照片进行编辑 | 是（核心功能） |
-| 设备信息 | 应用崩溃分析和性能优化 | 否 |
-| 购买信息 | 订阅管理和支付处理 | 是（订阅功能） |
-
-### 2.2 我们不收集的信息
-
-- 您的姓名、电子邮件地址或其他个人身份信息
-- 您的照片内容或编辑作品
-- 您的位置信息
-- 您的联系人信息
+Welcome to LuminaCut (hereinafter referred to as "the App"). This Privacy Policy is intended to inform you about how we collect, use, store, and protect your personal information. By using the App, you agree to the terms of this Privacy Policy.
 
 ---
 
-## 3. 权限说明
+## 2. Information Collection
 
-### 3.1 相机权限 (android.permission.CAMERA)
+### 2.1 Information We Collect
 
-**用途**：允许应用使用设备相机拍摄照片，以便进行后续编辑处理。
+The App may collect the following types of information:
 
-**是否必需**：是，这是应用的核心功能之一。
+| Information Type | Purpose | Required |
+|-----------------|---------|----------|
+| Camera Permission | Taking photos for editing | Yes (Core Feature) |
+| Photo Library Access | Selecting photos for editing | Yes (Core Feature) |
+| Device Information | App crash analysis and performance optimization | No |
+| Purchase Information | Subscription management and payment processing | Yes (Subscription Feature) |
 
-### 3.2 存储权限
+### 2.2 Information We Do NOT Collect
 
-**用途**：允许应用读取和保存照片到设备存储。
-
-**是否必需**：是，用于导入和导出编辑后的照片。
-
----
-
-## 4. 数据存储
-
-### 4.1 本地存储
-
-- 所有照片编辑均在您的设备本地完成
-- 编辑后的照片保存在您的设备相册中
-- 我们不会将您的照片上传到任何服务器
-
-### 4.2 第三方服务
-
-本应用使用以下第三方服务：
-
-| 服务提供商 | 用途 | 隐私政策 |
-|-----------|------|----------|
-| RevenueCat | 订阅和支付管理 | https://www.revenuecat.com/privacy |
+- Your name, email address, or other personal identification information
+- Your photo content or edited works
+- Your location information
+- Your contact information
 
 ---
 
-## 5. 支付信息
+## 3. Permissions
 
-- 所有支付处理由 Google Play 商店完成
-- 我们不存储您的支付卡信息
-- 支付信息由 Google 安全处理
+### 3.1 Camera Permission (android.permission.CAMERA)
 
----
+**Purpose**: Allows the app to use the device camera to take photos for subsequent editing.
 
-## 6. 数据安全
+**Required**: Yes, this is one of the core features of the app.
 
-我们采取合理的安全措施保护您的信息：
+### 3.2 Storage Permission
 
-- 所有数据传输使用加密连接
-- 本地数据存储在应用沙盒中
-- 定期更新安全措施以防止未经授权的访问
+**Purpose**: Allows the app to read and save photos to device storage.
+
+**Required**: Yes, for importing and exporting edited photos.
 
 ---
 
-## 7. 联系我们
+## 4. Data Storage
 
-如果您对本隐私政策有任何疑问或建议，请通过以下方式联系我们：
+### 4.1 Local Storage
 
-- **电子邮件**：support@luminacut.com
-- **应用名称**：LuminaCut
+- All photo editing is done locally on your device
+- Edited photos are saved to your device's photo album
+- We do not upload your photos to any server
+
+### 4.2 Third-Party Services
+
+The app uses the following third-party services:
+
+| Service Provider | Purpose | Privacy Policy |
+|-----------------|---------|----------------|
+| RevenueCat | Subscription and payment management | https://www.revenuecat.com/privacy |
+
+---
+
+## 5. Payment Information
+
+- All payment processing is handled by Google Play Store
+- We do not store your payment card information
+- Payment information is securely processed by Google
+
+---
+
+## 6. Data Security
+
+We take reasonable security measures to protect your information:
+
+- All data transmission uses encrypted connections
+- Local data is stored in the app sandbox
+- Regular security updates to prevent unauthorized access
+
+---
+
+## 7. Contact Us
+
+If you have any questions or suggestions about this Privacy Policy, please contact us:
+
+- **Email**: huanggang7895123@gmail.com
+- **App Name**: LuminaCut
 
 ---
 
